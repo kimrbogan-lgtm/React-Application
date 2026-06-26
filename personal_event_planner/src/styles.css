@@ -1,0 +1,39 @@
+body {
+font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+background: #f7f9fb;
+margin: 0;
+padding: 0;
+}
+
+
+/* Main app container that pushes content below fixed header */
+.app-container {
+padding-top: 72px; 
+max-width: 980px;
+margin: 0 auto;
+}
+
+
+/* Small screen responsive tweaks */
+@media (max-width: 576px) {
+.app-container {
+padding: 84px 12px 24px;
+}
+}
+
+
+.card-event {
+box-shadow: 0 4px 10px rgba(20,20,30,0.04);
+border: 1px solid rgba(0,0,0,0.04);
+}
+
+
+.event-meta {
+font-size: 0.9rem;
+color: #555;
+}
+
+
+.fixed-header-space {
+height: 72px;
+}
